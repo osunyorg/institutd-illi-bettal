@@ -9,6 +9,23 @@ fr:
   buildFuture: true
   params:
     contact_details:
+      emails:
+        email:
+          label: >-
+            illi.betttal@gmail.com
+          value: >-
+            mailto:illi.betttal@gmail.com
+      social_networks:
+        instagram:
+          label: >-
+            illisible_maiscdelart
+          value: >-
+            https://instagram.com/illisible_maiscdelart
+        linkedin:
+          label: >-
+            illi-bettal-26288b265
+          value: >-
+            www.linkedin.com/in/illi-bettal-26288b265/
 
   taxonomies:
     administrator: administrators
