@@ -14,3 +14,7 @@ for = ["**/*.png", "**/*.jpg", "**/*.jpeg", "**/*.gif", "**/*.webp"]
 [headers.values]
 Cache-Control = "max-age=31536000, no-transform, public"
 
+[[redirects]]
+from = "/projets/2026-cartographie-sensible-1-1/index.html"
+to = "/projets/2026-capitalisme-symbiotique/"
+
